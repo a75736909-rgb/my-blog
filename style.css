@@ -9,7 +9,6 @@ article {
     border: 1px solid #ccc;
     border-radius: 8px;
     padding: 16px;
-    margin-bottom: 16px;
 }
 
 main {
@@ -20,5 +19,11 @@ main {
 @media (min-width: 700px) {
     main{
         grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1000px) {
+    main{
+        grid-template-columns: 1fr 1fr 1fr;
     }
 }
